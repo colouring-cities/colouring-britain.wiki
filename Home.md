@@ -1,4 +1,4 @@
-[Colouring London](http://www.colouringlondon.org/) is a crowd-sourcing web project, collecting data on the buildings of London. Colouring London is part of the Colouring Cities Research Programme (CCRP).
+[Colouring London](http://www.colouringlondon.org/) is a crowd-sourcing web project, collecting data on the buildings of London. Colouring London is part of the [Colouring Cities Research Programme (CCRP)](https://colouringcities.org/).
 
 ## Useful Links
 - [Colouring Cities Core Platform](https://github.com/colouring-cities/colouring-core) - Common code platform used by all Colouring Cities projects.
