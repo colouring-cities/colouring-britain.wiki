@@ -10,3 +10,8 @@
 - [Technical design document](https://github.com/colouring-cities/colouring-london/wiki/Technical-design-document)
 - [Data formats](https://github.com/colouring-cities/colouring-london/wiki/Backup-data-formats)
 - [Data sources](https://github.com/colouring-cities/colouring-london/wiki/Potential-data-sources)
+
+## Instructions and Troubleshooting
+Guides for managing the deployment of the Colouring Britain Platform.
+
+- [Resizing the Data Drive](https://github.com/colouring-cities/colouring-britain/wiki/Resizing-the-Data-Drive)
